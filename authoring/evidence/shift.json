@@ -1,0 +1,93 @@
+{
+  "dev": {
+    "n": 44658,
+    "outside_pct": 0.0,
+    "matched": 1076,
+    "median_absolute_difference": 0.0011,
+    "mean_difference": 0.0013
+  },
+  "r02": {
+    "n": 96255,
+    "outside_pct": 22.6731,
+    "matched": 716,
+    "median_absolute_difference": 0.0036,
+    "mean_difference": 0.0002
+  },
+  "r03": {
+    "n": 111446,
+    "outside_pct": 30.8257,
+    "matched": 700,
+    "median_absolute_difference": 0.0041,
+    "mean_difference": 0.0026
+  },
+  "r04": {
+    "n": 342171,
+    "outside_pct": 15.2114,
+    "matched": 5926,
+    "median_absolute_difference": 0.002,
+    "mean_difference": -0.0
+  },
+  "r05": {
+    "n": 175716,
+    "outside_pct": 46.8495,
+    "matched": 883,
+    "median_absolute_difference": 0.0035,
+    "mean_difference": 0.0025
+  },
+  "r06": {
+    "n": 331018,
+    "outside_pct": 54.4239,
+    "matched": 646,
+    "median_absolute_difference": 0.0025,
+    "mean_difference": -0.0029
+  },
+  "r07": {
+    "n": 247559,
+    "outside_pct": 58.7537,
+    "matched": 564,
+    "median_absolute_difference": 0.0033,
+    "mean_difference": 0.0022
+  },
+  "r08": {
+    "n": 411718,
+    "outside_pct": 21.6852,
+    "matched": 6321,
+    "median_absolute_difference": 0.0033,
+    "mean_difference": 0.0039
+  },
+  "r09": {
+    "n": 209968,
+    "outside_pct": 22.5411,
+    "matched": 2945,
+    "median_absolute_difference": 0.0028,
+    "mean_difference": -0.0001
+  },
+  "r10": {
+    "n": 153434,
+    "outside_pct": 53.9737,
+    "matched": 230,
+    "median_absolute_difference": 0.0029,
+    "mean_difference": -0.0009
+  },
+  "r11": {
+    "n": 162857,
+    "outside_pct": 18.9657,
+    "matched": 2532,
+    "median_absolute_difference": 0.0026,
+    "mean_difference": -0.0018
+  },
+  "r12": {
+    "n": 165742,
+    "outside_pct": 42.5143,
+    "matched": 592,
+    "median_absolute_difference": 0.0043,
+    "mean_difference": 0.0035
+  },
+  "r13": {
+    "n": 136869,
+    "outside_pct": 31.0852,
+    "matched": 786,
+    "median_absolute_difference": 0.0061,
+    "mean_difference": -0.0032
+  }
+}

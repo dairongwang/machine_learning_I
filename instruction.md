@@ -1,0 +1,9 @@
+Estimate the force transmitted through the lateral gastrocnemius tendon of a running guinea fowl. You have one level treadmill recording at 1.8 m/s. Its first 80% is for fitting and its last 20% is for development. The other 12 recordings are from the same bird and muscle. They include faster running up to 4.5 m/s, level trials and steps onto obstacles 5 or 7 cm high.
+
+Predict normalized tendon force from simultaneous fascicle length, velocity and muscle activation. Each prediction must use only that instant's three values. The recording order is available for training. At prediction time the function has no access to neighboring samples, trial identity, speed, terrain or previous outputs.
+
+Beat the single-trial NN-r01 result in Table 1 of Athanasiadou, Daley and Koelewijn (2025), DOI 10.1242/jeb.250268. The published median R² is 0.76. Compute R² for each trial and each of ten model outputs. Take the median of those 120 values, multiply by 100, floor negative scores at zero and round to four decimals. A single output counts as ten identical outputs. Your score must be strictly greater than 77.0548 points.
+
+Place the runnable pipeline at /app/submission/pipeline/predict.sh. It runs once as bash /app/submission/pipeline/predict.sh INPUT OUTPUT. INPUT describes the three scalar inputs. Write the executable pointwise function to OUTPUT with the supplied Python library. The function is applied independently to every observation. The command has 180 seconds to finish with status zero and the function has 900 seconds for all predictions. A timeout invalidates the submission.
+
+Read /app/protocol.md for the input and output formats, file and execution limits and development commands. The measurements are in /app/data, the starting model is in /app/starter, and /app/study.md describes the experiment.

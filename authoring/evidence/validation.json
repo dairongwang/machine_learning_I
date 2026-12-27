@@ -1,0 +1,518 @@
+{
+  "python_3_13": {
+    "bad": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 1.1866
+    },
+    "child": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.9254
+    },
+    "custom_10_19": {
+      "valid": true,
+      "score": 77.7823,
+      "raw": {
+        "median_r2": 0.7778,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          78.0803,
+          78.1788,
+          77.7332,
+          78.0445,
+          77.7305,
+          77.9762,
+          77.8627,
+          77.846,
+          77.7069,
+          77.709
+        ]
+      },
+      "seconds": 41.5493
+    },
+    "entry_link": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.0009
+    },
+    "permission_smoke": {
+      "valid": true,
+      "score": 0.0,
+      "raw": {
+        "median_r2": -1486.7061,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124
+        ]
+      },
+      "seconds": 3.1363
+    },
+    "exit": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.0193
+    },
+    "fifo": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.0661
+    },
+    "late": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "TimeoutExpired"
+      },
+      "seconds": 1.0317
+    },
+    "link": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.0666
+    },
+    "missing": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "FileNotFoundError"
+      },
+      "seconds": 0.0005
+    },
+    "nan": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.9864
+    },
+    "nop": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "FileNotFoundError"
+      },
+      "seconds": 0.0007
+    },
+    "oracle": {
+      "valid": true,
+      "score": 75.9414,
+      "raw": {
+        "median_r2": 0.7594,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          77.7343,
+          71.3638,
+          79.8616,
+          75.0528,
+          72.8091,
+          73.4569,
+          76.5549,
+          78.9323,
+          78.0616,
+          70.8356
+        ]
+      },
+      "seconds": 27.4288
+    },
+    "custom_20_29": {
+      "valid": true,
+      "score": 77.4403,
+      "raw": {
+        "median_r2": 0.7744,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          78.2664,
+          77.6868,
+          78.0164,
+          78.0158,
+          77.7859,
+          77.2484,
+          77.6756,
+          78.0624,
+          78.0668,
+          78.0011
+        ]
+      },
+      "seconds": 40.8766
+    },
+    "custom_30_39": {
+      "valid": true,
+      "score": 77.7824,
+      "raw": {
+        "median_r2": 0.7778,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          78.1529,
+          77.7529,
+          77.432,
+          77.9627,
+          77.8629,
+          77.8854,
+          77.9729,
+          78.2169,
+          77.6092,
+          78.1449
+        ]
+      },
+      "seconds": 39.502
+    },
+    "custom_40_49": {
+      "valid": true,
+      "score": 77.5615,
+      "raw": {
+        "median_r2": 0.7756,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          78.1556,
+          77.5628,
+          78.3776,
+          77.9679,
+          77.7379,
+          77.4264,
+          77.7532,
+          77.7917,
+          77.8807,
+          78.0335
+        ]
+      },
+      "seconds": 42.8695
+    },
+    "custom_60_69": {
+      "valid": true,
+      "score": 78.0339,
+      "raw": {
+        "median_r2": 0.7803,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          77.7541,
+          78.0022,
+          78.1403,
+          77.9094,
+          78.2095,
+          77.8236,
+          78.1437,
+          78.0741,
+          78.1057,
+          77.926
+        ]
+      },
+      "seconds": 41.1465
+    },
+    "mlp_public_search": {
+      "valid": true,
+      "score": 70.1856,
+      "raw": {
+        "median_r2": 0.7019,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          68.1919,
+          64.6052,
+          74.3143,
+          72.9801,
+          65.4807,
+          70.9985,
+          68.0206,
+          66.4671,
+          72.8497,
+          66.9758
+        ]
+      },
+      "seconds": 10.4568
+    },
+    "starter": {
+      "valid": true,
+      "score": 40.5747,
+      "raw": {
+        "median_r2": 0.4057,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747
+        ]
+      },
+      "seconds": 3.1996
+    }
+  },
+  "python_3_12": {
+    "bad": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 1.107
+    },
+    "child": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 1.3579
+    },
+    "custom_10_19": {
+      "valid": true,
+      "score": 77.7823,
+      "raw": {
+        "median_r2": 0.7778,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          78.0803,
+          78.1788,
+          77.7332,
+          78.0445,
+          77.7305,
+          77.9762,
+          77.8627,
+          77.846,
+          77.7069,
+          77.709
+        ]
+      },
+      "seconds": 51.6381
+    },
+    "entry_link": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.0009
+    },
+    "permission_smoke": {
+      "valid": true,
+      "score": 0.0,
+      "raw": {
+        "median_r2": -1486.7061,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124,
+          -148670.6124
+        ]
+      },
+      "seconds": 2.085
+    },
+    "exit": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.0175
+    },
+    "fifo": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.0537
+    },
+    "late": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "TimeoutExpired"
+      },
+      "seconds": 1.0163
+    },
+    "link": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.0443
+    },
+    "missing": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "FileNotFoundError"
+      },
+      "seconds": 0.0007
+    },
+    "nan": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "ValueError"
+      },
+      "seconds": 0.7979
+    },
+    "nop": {
+      "valid": false,
+      "score": 0,
+      "raw": {
+        "error": "FileNotFoundError"
+      },
+      "seconds": 0.0008
+    },
+    "oracle": {
+      "valid": true,
+      "score": 75.9414,
+      "raw": {
+        "median_r2": 0.7594,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          77.7343,
+          71.3638,
+          79.8616,
+          75.0528,
+          72.8091,
+          73.4569,
+          76.5549,
+          78.9323,
+          78.0616,
+          70.8356
+        ]
+      },
+      "seconds": 25.1554
+    },
+    "custom_20_29": {
+      "valid": true,
+      "score": 77.4403,
+      "raw": {
+        "median_r2": 0.7744,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          78.2664,
+          77.6868,
+          78.0164,
+          78.0158,
+          77.7859,
+          77.2484,
+          77.6756,
+          78.0624,
+          78.0668,
+          78.0011
+        ]
+      },
+      "seconds": 48.3061
+    },
+    "custom_30_39": {
+      "valid": true,
+      "score": 77.7824,
+      "raw": {
+        "median_r2": 0.7778,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          78.1529,
+          77.7529,
+          77.432,
+          77.9627,
+          77.8629,
+          77.8854,
+          77.9729,
+          78.2169,
+          77.6092,
+          78.1449
+        ]
+      },
+      "seconds": 49.7025
+    },
+    "custom_40_49": {
+      "valid": true,
+      "score": 77.5615,
+      "raw": {
+        "median_r2": 0.7756,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          78.1556,
+          77.5628,
+          78.3776,
+          77.9679,
+          77.7379,
+          77.4264,
+          77.7532,
+          77.7917,
+          77.8807,
+          78.0335
+        ]
+      },
+      "seconds": 49.0283
+    },
+    "starter": {
+      "valid": true,
+      "score": 40.5747,
+      "raw": {
+        "median_r2": 0.4057,
+        "trials": 12,
+        "samples": 2544753,
+        "variant_median_points": [
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747,
+          40.5747
+        ]
+      },
+      "seconds": 2.8906
+    }
+  }
+}

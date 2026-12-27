@@ -1,0 +1,9 @@
+FROM python:3.13-slim-bookworm@sha256:a1165e272e578941b84abc79e4ab38a0305cd12803a5c4247979ac7655f4d641
+RUN apt-get update && apt-get install -y --no-install-recommends bash curl ca-certificates tmux asciinema util-linux procps && rm -rf /var/lib/apt/lists/*
+COPY requirements.txt /opt/requirements.txt
+RUN pip install --no-cache-dir --only-binary=:all: --require-hashes -r /opt/requirements.txt
+ENV OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+WORKDIR /app
+COPY . /app/
+ENV PYTHONPATH=/app/lib
+RUN mkdir -p /app/submission/pipeline
