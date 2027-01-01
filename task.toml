@@ -2,19 +2,19 @@ schema_version = "1.4"
 artifacts = ["/app/submission"]
 
 [task]
-name = "afterquery/stride-transfer"
-description = "Infer lateral gastrocnemius tendon force during fast running and obstacle encounters from the fascicle mechanics and muscle activation observed in one slow level run."
+name = "afterquery/pressure-forecast"
+description = "Predict whether an ICU patient will develop acute hypotension in the coming hour using the preceding ten hours of mean arterial pressure."
 authors = [{ name = "Dairong Wang", email = "dairongwang@gmail.com" }]
-keywords = ["muscle-physiology", "neuromechanics", "electromyography", "locomotion", "tendon-force"]
+keywords = ["hemodynamics", "acute-hypotension", "critical-care", "arterial-pressure", "physiological-forecasting"]
 
 [metadata]
-published_score = 76.0000
-pass_rule = "beat"
-score_tolerance = 1.0548
-paper = "https://doi.org/10.1242/jeb.250268"
-data_source = "Daley, Koelewijn and Athanasiadou, Zenodo v2 (2025), https://doi.org/10.5281/zenodo.15968637. Experimental measurements and fitted networks. Analysis code at https://doi.org/10.5281/zenodo.15836088."
-data_provenance = "Athanasiadou et al. (2025), Fig. 2A and Table 1, Bird 1 LG, NN-r01. As in the single-trial study, use the first 80% of Bl3 r01 for fitting, the last 20% for validation and each of the other twelve complete trials r02 through r13 for prediction. Signals are filtered and normalized following the authors' code. The original EMG scale uses peaks from the bird's high-speed recordings, without force labels. Ground truth is measured, normalized tendon-buckle force. The source answers are public in the deposit. The offline solver image includes only trial r01 after processing. All remaining trials, fitted reference weights and author evidence are excluded from that image."
-data_license = "CC-BY-4.0"
+published_score = 92.5
+pass_rule = "match"
+score_tolerance = 0.0
+paper = "https://physionet.org/files/challenge-2009/1.0.0/papers/0549.pdf"
+data_source = "G. B. Moody and L. H. Lehman, PhysioNet/CinC Challenge 2009 v1.0.0 (https://physionet.org/content/challenge-2009/1.0.0/). Numerical records and historical templates from the Henriques release in the same dataset. https://physionet.org/content/challenge-2009/1.0.0/sources/Henriques/"
+data_provenance = "One real ICU dataset. Moody and Lehman (2009), sections 2.2 and 2.3, document the 60 historical training records and the previously unreleased records. Event 2 uses all 40 Test Set B records, 201 through 240. Use only the b segment before the forecast time. No Set A records, clinical records or post-cutoff test values enter training. Convert pressure to mmHg and average each minute as in the authors' software. The organizers released the event-2-answers.txt classifications after the competition. These answers are public online but excluded from the offline workspace. The separate verifier passes an anonymous pressure history to each process."
+data_license = "ODC-By-1.0"
 author_name = "Dairong Wang"
 author_email = "dairongwang@gmail.com"
 author_organization = "DW Group, Inc."
@@ -22,35 +22,35 @@ author_profile = "https://github.com/dairongwang"
 conflicts_of_interest = "The author is affiliated with DW Group, Inc."
 domain = "life-sciences"
 field = "biology"
-subfield = "Comparative muscle physiology and locomotor biomechanics"
+subfield = "Cardiovascular physiology and prediction of acute hypotension from ICU monitoring"
 category = "Science"
 subcategory = "Biology & Biotechnology"
-tags = ["muscle-physiology", "neuromechanics", "electromyography", "locomotion", "tendon-force"]
-expert_time_estimate_hours = 24.0
-relevant_experience = "Bioinformatics and genetics, including statistical modelling of biomedical data and simulation-based evaluation of estimation methods. This task applies that experience to evaluating how models transfer between physiological recording conditions."
-difficulty_explanation = "These are real in vivo muscle recordings. In a slow stride, the activation signal, shortening velocity and fascicle length change together. A brief increase in activation can coincide with rapid shortening or with a muscle bearing load on landing. The resulting forces differ. One recording gives little evidence about which relationships persist when the bird runs faster or lands on an obstacle. The standard Hill model treats activation, length and velocity as separable contributions to active force and assigns passive force to stretch beyond slack length. A single narrow range of excursions leaves slack length and stiffness poorly identified. The development segment repeats the same gait, so a flexible model can also learn the timing of that gait and lose accuracy on a new loading pattern. The prediction has to work without contact phase, recent strain or a terrain label."
-solution_explanation = "The published NN-r01 method searches over feedforward regressors for instantaneous normalized force. The reference evaluates all ten original fitted networks. An independent implementation tests a coupled change in contraction rate and recruitment at fixed excursion and estimates a smooth force law with a sublinear response to increased demand. Its fitting script reads only the public training trial. The authoring notes distinguish exploratory comparisons of hypotheses from the fixed procedure used for repeated fits."
-verification_explanation = "Compare each of ten outputs with measured buckle force in each of twelve trials. Take the median of all 120 R-squared values, multiply by 100, floor at zero and round to four decimals. Table 1 reports 0.76, or 76.0000 points. Resampling ten complete network fits as blocks over fixed trials gives a bootstrap standard error of 1.0548 points. Beat requires strictly more than 77.0548. The original networks reproduce 75.9414. The published Hill model scores 0.0000, ordinary least squares 40.5747, extra trees 66.7905 in a direct numerical control, and a development-selected neural network 70.1856. Four batches of the custom model score 77.4403 to 77.7824. A separate development-selected custom batch scores 78.0339. An invalid or missing submission has valid=false and score zero."
+tags = ["hemodynamics", "acute-hypotension", "critical-care", "arterial-pressure", "physiological-forecasting"]
+expert_time_estimate_hours = 12.0
+relevant_experience = "Bioinformatics and genetics, statistical modelling of biomedical measurements and simulation-based evaluation of estimation methods. The work here involves reconstructing physiological time series, separating measurement artifacts from pressure changes, validating patient-level forecasts and quantifying paired uncertainty."
+difficulty_explanation = "A falling mean arterial pressure can mark the start of sustained hypotension, a brief change that resolves with treatment, or an interruption in arterial monitoring. A fixed pressure cutoff treats these alike. Smoothing can remove a genuine fall or turn isolated artifacts into an apparent sustained decline. These real ICU recordings include patients with previous episodes who remain stable during the forecast hour. The mix of treatment and monitoring rates changes between cohorts. The researcher must decide which pressure changes reflect persistent circulatory instability and how to transfer that evidence across patients with different resting pressures."
+solution_explanation = "Henriques and Rocha (Computers in Cardiology 2009, pp. 549–552) led the original Event 2 submissions. Refit four linked generalized regression networks for each eligible training record. Choose a time scale by fitting that record's historical course. Compare pre-onset pressure shapes, transfer matched forecasts to the new patient's pressure range, then combine them in mmHg. The study software uses a short alarm to anticipate sustained onset. The verifier uses the organizers' actual classifications. A separate implementation tests a single joint forecast of the full hour."
+verification_explanation = "Use the official Event 2 classifications (https://physionet.org/files/challenge-2009/1.0.0/event-2-answers.txt). Each of the 40 patients contributes one binary decision. The percentage correct is 2.5 times the number correct. The published 37 of 40 sets a match target of 92.5. A deterministic count needs zero tolerance. Ten refits check repeatability under shuffled order. The published method and the direct model each classified 37 patients correctly. The constant predicted 26 correctly, the starter 35, the radial-kernel classifier 34 and Extra Trees 31. A missing submission, invalid output or nonzero exit gives score zero and valid false."
 
 [verifier]
-timeout_sec = 1800.0
+timeout_sec = 4200.0
 environment_mode = "separate"
 
 [verifier.environment]
-network_mode = "no-network"
-build_timeout_sec = 1200.0
-cpus = 2
-memory_mb = 4096
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
 storage_mb = 10240
 gpus = 0
+network_mode = "no-network"
 
 [agent]
 timeout_sec = 36000.0
 
 [environment]
-build_timeout_sec = 1200.0
-cpus = 4
-memory_mb = 8192
-storage_mb = 20480
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
 gpus = 0
 network_mode = "no-network"

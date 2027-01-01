@@ -5,5 +5,4 @@ RUN pip install --no-cache-dir --only-binary=:all: --require-hashes -r /opt/requ
 ENV OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 WORKDIR /app
 COPY . /app/
-ENV PYTHONPATH=/app/lib
 RUN mkdir -p /app/submission/pipeline

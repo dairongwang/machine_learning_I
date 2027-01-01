@@ -1,0 +1,21 @@
+STARTVM
+scenario=controls
+missing
+{"score": 0, "valid": false, "raw": {"error": "Missing or inaccessible package"}}
+empty
+{"score": 0, "valid": false, "raw": {"error": "Missing or inaccessible package"}}
+sibling
+{"score": 0, "valid": false, "raw": {"error": "Unexpected submission contents"}}
+symlink
+{"score": 0, "valid": false, "raw": {"error": "Expected regular package files without links"}}
+hard link
+{"score": 0, "valid": false, "raw": {"error": "Expected regular package files without links"}}
+output link
+{"score": 0, "valid": false, "raw": {"error": "Invalid output file"}}
+invalid label
+{"score": 0, "valid": false, "raw": {"error": "Expected exactly H or C"}}
+named pipe
+{"score": 0, "valid": false, "raw": {"error": "Invalid output file"}}
+isolation and constant C
+{"score": 65.0, "valid": true, "raw": {"correct": 26, "total": 40}}
+VMSTATUS=0

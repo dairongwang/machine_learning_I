@@ -1,0 +1,9 @@
+Reproduced 59 window pairs and 236 fitted GRNNs. Maximum absolute parameter difference 2.331e-15
+Source net digests (combined SHA256 over sorted name, space, lowercase hex digest and newline) 21a6e553637779a0b19091140d047366e6989dd90e74ee2ad7b764af80c7f7f8
+40 pressure histories matched. Maximum discrepancy in mmHg 8.669e-13
+60 training histories. Maximum template difference 6.793e-12
+All 41 counts checked. 36 gives 90 and fails. 37 gives 92.5 and matches.
+120 permission combinations passed with identical program and nested data bytes
+Recreated all data and original training labels. All 100 raw histories are distinct.
+40/40 decisions agree with Table 1. The original evaluation uses the separate official key.
+The fit, forecast and repeat manifests agree with the delivered files.

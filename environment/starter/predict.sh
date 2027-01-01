@@ -1,3 +1,3 @@
 #!/bin/bash
 set -eu
-exec python "$(dirname "$0")/predict.py" "$1" "$2"
+exec python -B "$(dirname "$0")/predict.py" "$1" "$2"

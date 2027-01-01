@@ -1,0 +1,4 @@
+STARTVM
+scenario=normal
+{"score": 92.5, "valid": true, "raw": {"correct": 37, "total": 40}}
+VMSTATUS=0

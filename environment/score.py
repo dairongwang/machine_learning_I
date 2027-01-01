@@ -1,11 +1,19 @@
-import sys
+"""Score a complete list of Event 2 development predictions."""
+
 from pathlib import Path
-import numpy as np
-base=Path(__file__).resolve().parent
-sys.path.insert(0,str(base/'lib'))
-from engine import Graph,measure,score
-g=Graph(sys.argv[1])
-for split in ['train','dev']:
-    d=np.load(base/'data'/(split+'.npz'))
-    r=measure(d['y'],g(d['x']))
-    print(split,'score',format(score(r),'.4f'),'R2',round(float(np.median(r)),4))
+import csv, sys
+
+here = Path(__file__).resolve().parent
+truth = {r["case"]: r["label"] for r in csv.DictReader((here / "data/labels.csv").open())}
+with open(sys.argv[1], newline="") as f:
+    reader = csv.DictReader(f)
+    predictions = list(reader)
+if (
+    reader.fieldnames != ["case", "prediction"]
+    or len(predictions) != len(truth)
+    or {r["case"] for r in predictions} != set(truth)
+    or any(r["prediction"] not in ("H", "C") or None in r for r in predictions)
+):
+    raise SystemExit("Expected one case,prediction row for each H and C example")
+n = sum(r["prediction"] == truth[r["case"]] for r in predictions)
+print(f"{n}/{len(truth)} correct, {100 * n / len(truth):.2f} points")

@@ -1,0 +1,370 @@
+{
+  "development": {
+    "logistic": {
+      "correct": 42,
+      "total": 60,
+      "points": 70.0,
+      "H_correct": 21,
+      "C_correct": 21,
+      "different": 18,
+      "difference_points": 3.333,
+      "paired_se": 7.045,
+      "paired_interval": [
+        -10.0,
+        16.667
+      ]
+    },
+    "rbf": {
+      "correct": 45,
+      "total": 60,
+      "points": 75.0,
+      "H_correct": 21,
+      "C_correct": 24,
+      "different": 19,
+      "difference_points": 8.333,
+      "paired_se": 7.215,
+      "paired_interval": [
+        -5.0,
+        21.667
+      ]
+    },
+    "trees": {
+      "correct": 40,
+      "total": 60,
+      "points": 66.67,
+      "H_correct": 19,
+      "C_correct": 21,
+      "different": 18,
+      "difference_points": 0.0,
+      "paired_se": 7.049,
+      "paired_interval": [
+        -13.333,
+        13.333
+      ]
+    },
+    "constant": {
+      "correct": 30,
+      "total": 60,
+      "points": 50.0,
+      "H_correct": 0,
+      "C_correct": 30,
+      "different": 20,
+      "difference_points": -16.667,
+      "paired_se": 7.132,
+      "paired_interval": [
+        -30.0,
+        -3.333
+      ]
+    },
+    "starter": {
+      "correct": 38,
+      "total": 60,
+      "points": 63.33,
+      "H_correct": 16,
+      "C_correct": 22,
+      "different": 14,
+      "difference_points": -3.333,
+      "paired_se": 6.203,
+      "paired_interval": [
+        -15.0,
+        8.333
+      ]
+    },
+    "persistence": {
+      "correct": 31,
+      "total": 60,
+      "points": 51.67,
+      "H_correct": 1,
+      "C_correct": 30,
+      "different": 19,
+      "difference_points": -15.0,
+      "paired_se": 6.977,
+      "paired_interval": [
+        -28.333,
+        -1.667
+      ]
+    },
+    "recent65": {
+      "correct": 39,
+      "total": 60,
+      "points": 65.0,
+      "H_correct": 10,
+      "C_correct": 29,
+      "different": 11,
+      "difference_points": -1.667,
+      "paired_se": 5.403,
+      "paired_interval": [
+        -11.667,
+        8.333
+      ]
+    },
+    "recent_mean": {
+      "correct": 30,
+      "total": 60,
+      "points": 50.0,
+      "H_correct": 0,
+      "C_correct": 30,
+      "different": 20,
+      "difference_points": -16.667,
+      "paired_se": 7.132,
+      "paired_interval": [
+        -30.0,
+        -3.333
+      ]
+    },
+    "trend": {
+      "correct": 37,
+      "total": 60,
+      "points": 61.67,
+      "H_correct": 10,
+      "C_correct": 27,
+      "different": 13,
+      "difference_points": -5.0,
+      "paired_se": 5.935,
+      "paired_interval": [
+        -16.667,
+        6.667
+      ]
+    },
+    "nearest": {
+      "correct": 30,
+      "total": 60,
+      "points": 50.0,
+      "H_correct": 10,
+      "C_correct": 20,
+      "different": 18,
+      "difference_points": -16.667,
+      "paired_se": 6.704,
+      "paired_interval": [
+        -30.0,
+        -3.333
+      ]
+    },
+    "direct": {
+      "correct": 40,
+      "total": 60,
+      "points": 66.67,
+      "H_correct": 15,
+      "C_correct": 25,
+      "different": 0,
+      "difference_points": 0.0,
+      "paired_se": 0.0,
+      "paired_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "strict_window": {
+      "correct": 38,
+      "total": 60,
+      "points": 63.33,
+      "H_correct": 11,
+      "C_correct": 27,
+      "different": 6,
+      "difference_points": -3.333,
+      "paired_se": 4.055,
+      "paired_interval": [
+        -11.667,
+        5.0
+      ]
+    },
+    "published": {
+      "correct": 40,
+      "total": 60,
+      "points": 66.67,
+      "H_correct": 15,
+      "C_correct": 25,
+      "different": 0,
+      "difference_points": 0.0,
+      "paired_se": 0.0,
+      "paired_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "event2": {
+    "logistic": {
+      "correct": 33,
+      "total": 40,
+      "points": 82.5,
+      "H_correct": 12,
+      "C_correct": 21,
+      "different": 4,
+      "difference_points": -10.0,
+      "paired_se": 4.735,
+      "paired_interval": [
+        -20.0,
+        -2.5
+      ]
+    },
+    "rbf": {
+      "correct": 34,
+      "total": 40,
+      "points": 85.0,
+      "H_correct": 13,
+      "C_correct": 21,
+      "different": 5,
+      "difference_points": -7.5,
+      "paired_se": 5.474,
+      "paired_interval": [
+        -17.5,
+        2.5
+      ]
+    },
+    "trees": {
+      "correct": 31,
+      "total": 40,
+      "points": 77.5,
+      "H_correct": 14,
+      "C_correct": 17,
+      "different": 10,
+      "difference_points": -15.0,
+      "paired_se": 7.547,
+      "paired_interval": [
+        -30.0,
+        0.0
+      ]
+    },
+    "constant": {
+      "correct": 26,
+      "total": 40,
+      "points": 65.0,
+      "H_correct": 0,
+      "C_correct": 26,
+      "different": 15,
+      "difference_points": -27.5,
+      "paired_se": 8.716,
+      "paired_interval": [
+        -45.0,
+        -10.0
+      ]
+    },
+    "starter": {
+      "correct": 35,
+      "total": 40,
+      "points": 87.5,
+      "H_correct": 14,
+      "C_correct": 21,
+      "different": 6,
+      "difference_points": -5.0,
+      "paired_se": 6.063,
+      "paired_interval": [
+        -17.5,
+        7.5
+      ]
+    },
+    "persistence": {
+      "correct": 29,
+      "total": 40,
+      "points": 72.5,
+      "H_correct": 3,
+      "C_correct": 26,
+      "different": 12,
+      "difference_points": -20.0,
+      "paired_se": 8.082,
+      "paired_interval": [
+        -35.0,
+        -5.0
+      ]
+    },
+    "recent65": {
+      "correct": 32,
+      "total": 40,
+      "points": 80.0,
+      "H_correct": 7,
+      "C_correct": 25,
+      "different": 9,
+      "difference_points": -12.5,
+      "paired_se": 7.297,
+      "paired_interval": [
+        -27.5,
+        2.5
+      ]
+    },
+    "recent_mean": {
+      "correct": 30,
+      "total": 40,
+      "points": 75.0,
+      "H_correct": 4,
+      "C_correct": 26,
+      "different": 11,
+      "difference_points": -17.5,
+      "paired_se": 7.839,
+      "paired_interval": [
+        -32.5,
+        -2.5
+      ]
+    },
+    "trend": {
+      "correct": 30,
+      "total": 40,
+      "points": 75.0,
+      "H_correct": 7,
+      "C_correct": 23,
+      "different": 7,
+      "difference_points": -17.5,
+      "paired_se": 6.053,
+      "paired_interval": [
+        -30.0,
+        -7.5
+      ]
+    },
+    "nearest": {
+      "correct": 33,
+      "total": 40,
+      "points": 82.5,
+      "H_correct": 10,
+      "C_correct": 23,
+      "different": 6,
+      "difference_points": -10.0,
+      "paired_se": 5.89,
+      "paired_interval": [
+        -22.5,
+        0.0
+      ]
+    },
+    "direct": {
+      "correct": 37,
+      "total": 40,
+      "points": 92.5,
+      "H_correct": 13,
+      "C_correct": 24,
+      "different": 0,
+      "difference_points": 0.0,
+      "paired_se": 0.0,
+      "paired_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "strict_window": {
+      "correct": 36,
+      "total": 40,
+      "points": 90.0,
+      "H_correct": 10,
+      "C_correct": 26,
+      "different": 5,
+      "difference_points": -2.5,
+      "paired_se": 5.544,
+      "paired_interval": [
+        -12.5,
+        7.5
+      ]
+    },
+    "published": {
+      "correct": 37,
+      "total": 40,
+      "points": 92.5,
+      "H_correct": 13,
+      "C_correct": 24,
+      "different": 0,
+      "difference_points": 0.0,
+      "paired_se": 0.0,
+      "paired_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

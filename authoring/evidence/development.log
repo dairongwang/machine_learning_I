@@ -1,0 +1,15 @@
+logistic 42 of 60
+rbf 45 of 60
+trees 40 of 60
+constant 30 of 60
+starter 38 of 60
+persistence 31 of 60
+recent65 39 of 60
+recent_mean 30 of 60
+trend 37 of 60
+nearest 30 of 60
+direct 40 of 60
+strict_window 38 of 60
+published 40 of 60
+Full fit starter threshold 75
+Direct and published use the same window pair for 59 of 59 donors

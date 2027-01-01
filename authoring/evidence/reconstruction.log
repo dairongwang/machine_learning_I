@@ -1,0 +1,3 @@
+Reproduced 59 window pairs and 236 fitted GRNNs. Maximum absolute parameter difference 2.331e-15
+Source net digests (combined SHA256 over sorted name, space, lowercase hex digest and newline) 21a6e553637779a0b19091140d047366e6989dd90e74ee2ad7b764af80c7f7f8
+40 pressure histories matched. Maximum discrepancy in mmHg 8.669e-13
